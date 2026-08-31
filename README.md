@@ -19,6 +19,8 @@ Este proyecto implementa un sistema de administración de pagos con las siguient
 - Swagger / OpenAPI
 
 ---
+El ERD y flujo de trabajo se puede ver en 
+src/main/resources/Documentacion
 
 ## ⚙️ Instalación y ejecución
 
@@ -26,3 +28,5 @@ Este proyecto implementa un sistema de administración de pagos con las siguient
 ```bash
 git clone https://github.com/TeofilaMoo/pagos.git
 cd pagos
+
+
