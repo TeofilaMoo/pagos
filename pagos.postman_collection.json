@@ -1,0 +1,190 @@
+{
+  "info": {
+    "_postman_id": "ea2d0e17-5d7b-4e17-ac19-878040c3d780",
+    "name": "pagos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "8180452"
+  },
+  "item": [
+    {
+      "name": "consultaPorNumeroTransaccion",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/pagos/20260831-000108-25566696",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pagos",
+            "20260831-000108-25566696"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "estatusDeTransaccion",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/pagos/20260831-000108-25566696/estatus",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pagos",
+            "20260831-000108-25566696",
+            "estatus"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "guardarPago",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"concepto\": \"srvicio de internet\",\r\n  \"monto\": 350.51,\r\n  \"clienteOrigen\": \"00000001\",\r\n  \"clienteDestino\": \"00000002\",\r\n  \"numeroTransaccion\": \"20260831-120000-12365478\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/pagos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pagos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/pagos/20260831-000108-25566696/estatus?nuevoEstatus=RECHAZADO",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pagos",
+            "20260831-000108-25566696",
+            "estatus"
+          ],
+          "query": [
+            {
+              "key": "nuevoEstatus",
+              "value": "RECHAZADO"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "altaCliente",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Manuel\",\r\n  \"apellidoPaterno\": \"Pena\",\r\n  \"apellidoMaterno\": \"Moo\",\r\n  \"telefono\": \"9983077581\",\r\n  \"correo\": \"angel@gmail.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/clientes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clientes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "consultaClientePorNumero",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/clientes/00000003",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clientes",
+            "00000003"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "actualizaCliente",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Maria\",\r\n  \"apellidoPaterno\": \"Tamay\",\r\n  \"apellidoMaterno\": \"ake\",\r\n  \"telefono\": \"9988769543\",\r\n  \"correo\": \"mta@gmail.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/clientes/00000003",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clientes",
+            "00000003"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
